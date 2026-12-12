@@ -60,14 +60,14 @@
 			"id": "button-1797101909525",
 			"type": "github",
 			"value": "https://github.com/duanxiaosheng",
-			"label": "段晓笙",
+			"label": "",
 			"order": 2
 		},
 		{
 			"id": "button-1797102008062",
 			"type": "tg",
 			"value": "https://t.me/duanxiaosheng",
-			"label": "Dong",
+			"label": "",
 			"order": 3
 		},
 		{
@@ -83,6 +83,13 @@
 			"value": "/images/social-buttons/b5abbe11c0b15b14.png",
 			"label": "",
 			"order": 5
+		},
+		{
+			"id": "button-1797102270882",
+			"type": "email",
+			"value": "3983430@qq.com",
+			"label": "",
+			"order": 6
 		}
 	],
 	"clockShowSeconds": true,
