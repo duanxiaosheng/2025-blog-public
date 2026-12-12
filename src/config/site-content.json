@@ -55,9 +55,37 @@
 			"value": "/images/social-buttons/add1d26d8f387c5d.png",
 			"label": "",
 			"order": 1
+		},
+		{
+			"id": "button-1797101909525",
+			"type": "github",
+			"value": "https://github.com/duanxiaosheng",
+			"label": "段晓笙",
+			"order": 2
+		},
+		{
+			"id": "button-1797102008062",
+			"type": "tg",
+			"value": "https://t.me/duanxiaosheng",
+			"label": "Dong",
+			"order": 3
+		},
+		{
+			"id": "button-1797102087265",
+			"type": "x",
+			"value": "https://x.com/XD3983430",
+			"label": "",
+			"order": 4
+		},
+		{
+			"id": "button-1797102146228",
+			"type": "wechat",
+			"value": "/images/social-buttons/b5abbe11c0b15b14.png",
+			"label": "",
+			"order": 5
 		}
 	],
-	"clockShowSeconds": false,
+	"clockShowSeconds": true,
 	"summaryInContent": false,
 	"isCachePem": false,
 	"hideEditButton": false,
