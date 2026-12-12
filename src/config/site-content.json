@@ -1,8 +1,8 @@
 {
 	"meta": {
-		"title": "Dong'blog",
+		"title": "YYsuni",
 		"description": "YYsuni 的个人博客，记录前端开发、探索、笔记。前端 UI 更新代码仓库。",
-		"username": "Dong"
+		"username": "Suni"
 	},
 	"theme": {
 		"colorBrand": "#2fcbe7",
@@ -45,36 +45,14 @@
 		}
 	],
 	"currentBackgroundImageId": "",
-	"socialButtons": [
-		{
-			"id": "github",
-			"type": "github",
-			"value": "https://github.com/yysuni",
-			"label": "Github",
-			"order": 3
-		},
-		{
-			"id": "juejin",
-			"type": "juejin",
-			"value": "https://juejin.cn/user/2427311675422382",
-			"label": "稀土掘金",
-			"order": 2
-		},
-		{
-			"id": "email",
-			"type": "email",
-			"value": "yysuni1001@gmail.com",
-			"label": "",
-			"order": 1
-		}
-	],
+	"socialButtons": [],
 	"clockShowSeconds": false,
 	"summaryInContent": false,
 	"isCachePem": false,
 	"hideEditButton": false,
 	"enableCategories": true,
 	"themeId": "glass-sky",
-	"avatarVersion": 1797100910785,
+	"avatarVersion": 1797082624362,
 	"beian": {
 		"text": "",
 		"link": ""
