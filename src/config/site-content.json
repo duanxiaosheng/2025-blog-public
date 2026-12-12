@@ -1,8 +1,8 @@
 {
 	"meta": {
-		"title": "YYsuni",
+		"title": "Dong'blog",
 		"description": "YYsuni 的个人博客，记录前端开发、探索、笔记。前端 UI 更新代码仓库。",
-		"username": "Suni"
+		"username": "Dong"
 	},
 	"theme": {
 		"colorBrand": "#2fcbe7",
@@ -37,7 +37,7 @@
 			"url": "/images/art/bamboo-ink.jpg"
 		}
 	],
-	"currentArtImageId": "bamboo-ink",
+	"currentArtImageId": "1c7b726fe720679b",
 	"backgroundImages": [
 		{
 			"id": "",
@@ -74,7 +74,7 @@
 	"hideEditButton": false,
 	"enableCategories": true,
 	"themeId": "glass-sky",
-	"avatarVersion": 1797082624362,
+	"avatarVersion": 1797100910785,
 	"beian": {
 		"text": "",
 		"link": ""
